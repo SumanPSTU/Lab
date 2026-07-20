@@ -2,7 +2,7 @@ import sys
 from PyQt6.QtCore import QUrl, Qt
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
-    QLabel, QLineEdit, QPushButton, QTextEdit, QToolBar, 
+    QLabel, QLineEdit, QPushButton, QTextEdit, QToolBar,
     QStatusBar, QProgressBar, QSplitter
 )
 from PyQt6.QtGui import QAction, QKeySequence, QShortcut
@@ -154,7 +154,7 @@ class FullyFunctionalBrowser(QMainWindow):
         self.browser.show()
 
         # 5. Window Configurations
-        self.setWindowTitle("Python Native Web Browser")
+        self.setWindowTitle("Calculator")
         self.resize(1200, 800)
 
         # 6. Create Navigation Toolbar
