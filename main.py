@@ -142,7 +142,13 @@ class FullyFunctionalBrowser(QMainWindow):
         self.splitter = QSplitter(Qt.Orientation.Horizontal)
         self.splitter.addWidget(self.browser)
         self.splitter.addWidget(self.bisection_view)
-        self.splitter.setSizes([700, 500])  # Initial sizes
+        screen = QApplication.primaryScreen()
+        geometry = screen.availableGeometry()
+
+        width = geometry.width()
+        height = geometry.height()
+
+        self.resize(int(width * 0.8), int(height * 0.8)) # Initial sizes
         self.splitter.hide()
 
         # 4. Add widgets to layout
@@ -155,7 +161,7 @@ class FullyFunctionalBrowser(QMainWindow):
 
         # 5. Window Configurations
         self.setWindowTitle("Calculator")
-        self.resize(1200, 800)
+        self.resize(900, 700)
 
         # 6. Create Navigation Toolbar
         self.create_toolbar()
